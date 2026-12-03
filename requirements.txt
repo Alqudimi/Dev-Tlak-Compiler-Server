@@ -9,7 +9,7 @@ Deprecated==1.2.18
 docker==7.1.0
 Flask==3.1.1
 flask-cors==6.0.0
-Flask-JWT-Extended==4.7.1
+Flask-JWT-Extended==4.7.4
 Flask-SocketIO==5.5.1
 Flask-SQLAlchemy==3.1.1
 greenlet==3.2.3
